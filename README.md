@@ -22,4 +22,4 @@ I do red team work, web application testing, bug bounty and CTFs, and I build ha
 
 ## Contact
 
-[raymondfanuel.me](https://www.raymondfanuel.me) · [LinkedIn](https://www.linkedin.com/in/3xploiter0) · [X](https://x.com/3xploiter0) · tricksrayy@gmail.com
+[raymondfanuel.me](https://www.raymondfanuel.me) · [LinkedIn](https://www.linkedin.com/in/3xploiter0) · [X](https://x.com/3xploiter0)

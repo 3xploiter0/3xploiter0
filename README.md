@@ -26,13 +26,13 @@ I do red team work, web application testing, bug bounty and CTFs, and I build ha
 
 ## What I'm up to
 
-| | |
+| Area | Details |
 |:---|---|
 | Studying | B.Eng. Computer Engineering at Dar es Salaam Institute of Technology |
 | Community | Campus Ambassador at **Hackviser** |
 | Bug bounty | Bug hunting on **HackerOne** and **Bugcrowd** |
 | Building | Growing **[NexaCTF](https://nexactf.tech)**, a CTF and lab platform with 400+ hackers |
-| Previously | Past: Offensive Cybersecurity Content Engineer (Intern) at Zone Labs, May to Dec 2026 |
+| Previously | Offensive Cybersecurity Content Engineer (Intern) at Zone Labs, May to Dec 2026 |
 
 ## CTF results
 

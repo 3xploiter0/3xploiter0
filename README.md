@@ -34,16 +34,6 @@ I do red team work, web application testing, bug bounty and CTFs, and I build ha
 | Building | Growing **[NexaCTF](https://nexactf.tech)**, a CTF and lab platform with 400+ hackers |
 | Previously | Offensive Cybersecurity Content Engineer (Intern) at Zone Labs, May to Dec 2026 |
 
-## CTF results
-
-| Place | Event |
-|:---:|---|
-| 1st | ZeroTrace CTF (team captain) |
-| 1st | UniCyber: The Arena, Week 1 (Hall of Fame) |
-| 1st | Reign of Spades CTF, H4K-IT |
-| 3rd | Cyber Premier League, Sanifu |
-| 3rd | CTFZone |
-
 ## Selected work
 
 - **[NexaCTF](https://nexactf.tech)**: live CTF and lab platform I designed and built for Cyber Club DIT. Per-user Docker challenge instances, ranked scoreboards and Pro Labs over WireGuard.
